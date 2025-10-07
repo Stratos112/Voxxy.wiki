@@ -40,13 +40,16 @@
 	- Level three: sing 3 two intervals (do, me, sol)
 	- Level four: Level three, but it plays only the starting note
 	- Level five: harder and less common intervals
-- Sequences
+- Sequences  
+
 Lea wants
 - Daily little note you get and after 7 days it plays a little song for you and you can sing the song in a game
-- Big achievements
+- Big achievements  
+
 Sean wants
 - Rhythm exercise
-- Note duration for breath control
+- Note duration for breath control  
+
 Reesie wants
 - Harmony training - acapella with user singing one of the parts
 - Cute little guys and you can click them and adjust volume
