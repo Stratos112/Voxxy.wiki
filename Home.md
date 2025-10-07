@@ -7,3 +7,5 @@
 
 I am thinking we could have a section of pages for documenting current features and changes, as well as a section of pages for brainstorming new features. We could even have a section for workflow/organization/management if you wanted! 
 
+- [Current Games](current-games)
+- [Brainstorming](Brainstorming!)
