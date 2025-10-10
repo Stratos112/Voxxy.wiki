@@ -1,10 +1,9 @@
 [Voxxy](Home)
-MAybe an bout: 
-- Sky is
-Reesie is ....SEBS;
+
 
 ### Open Notes
 * [Notes](Notes)
+* [meeting notes](MoreNotes)
 ---
 ### Current Features
 * [Current Games](Current-Games)
