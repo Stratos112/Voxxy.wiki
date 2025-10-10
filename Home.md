@@ -8,4 +8,4 @@ I am thinking we could have a section of pages for documenting current features 
 
 - [Notes](Notes)
 - [Current Games](current-games)
-- [Brainstorming](Brainstorming!)
+- [brain farting](Brainstorming!)
