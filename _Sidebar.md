@@ -7,7 +7,7 @@
 ---
 ### Current Features
 * [User Profile](User-Profile)
-* [Range Game](Range Game)
+* [Range Game](Range-Game)
 * [Grading](Grading)
 ---
 ### New Ideas
