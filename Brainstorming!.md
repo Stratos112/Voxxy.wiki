@@ -14,6 +14,15 @@ Where would this be accessible from? Would it have some interactive components o
 - Elo/rank. How am I compared to others who use this app?
 - progress report, how am I compared to myself, when I started, how much have I improved?
 
-## Breath metrics/game.
+## A daily activity:
 
+- recommend a game, a level/stage and a difficulty for you to complete each day. Works towards your streak/acheivements. 
+
+## Other Games:
+### A Breath Game
 - How can the app understand the different types of singing/the different tones/airflow/physiological changes
+### Identify the pitch
+### Flat vs sharp
+### Intervals
+### Upload a song. 
+
