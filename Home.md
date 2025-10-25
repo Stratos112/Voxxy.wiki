@@ -2,10 +2,7 @@
 
 <img alt="Fox-calling_Fox-Factfile_BBC-Earth-Factfiles" src="https://github.com/user-attachments/assets/ad633eef-9247-4e94-b276-352cfe4e4edf" />
 
-## Pages
-
-I am thinking we could have a section of pages for documenting current features and changes, as well as a section of pages for brainstorming new features. We could even have a section for workflow/organization/management if you wanted! 
-
-- [Notes](Notes)
-- [Current Games](current-games)
-- [brain farting](Brainstorming!)
+## Questions for Reesie // Demo Topics
+- What sound should the reference pitch be? Would you like to find some? I made some simple oscillator sounds that are very pitch stable for now. 
+- Whats a "passing" grade regarding range determination (watch demo first) Do we like this metric? 
+- What should the range GUI look like? 
