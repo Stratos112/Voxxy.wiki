@@ -6,8 +6,9 @@
 * [meeting notes](MoreNotes)
 ---
 ### Current Features
-* [Current Games](Current-Games)
 * [User Profile](User-Profile)
+* [Range Game](Range Game)
+* [Grading](Grading)
 ---
 ### New Ideas
 [Brainstorming!](Brainstorming!)
