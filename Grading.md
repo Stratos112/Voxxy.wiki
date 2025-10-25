@@ -1,0 +1,31 @@
+The grading feature is static, and needs to be fed audio data in order to work.   
+  
+In order to feed it audio data, call the grade method from inside a hook like UseEffect or UseCallback. That way every refresh will pass new data to the grader for evaluation. You can then store and manipulate however you want. 
+
+### The Grading Benchmark:
+
+```
+if(current > explus3 || current < exmin3)
+        {
+            grade = 0;
+        }else{
+            let percent = 0;
+            if(current >= explus1){
+                percent = this.percent(current, explus1, explus3);
+                grade = percent * 50; //you are *at least* one semi sharp. best you can do is 50% up to 3 semitones sharp.
+            }
+            else if(current >= expected){
+                percent = this.percent(current, expected, explus1);
+                grade = (percent * 50) + 50; //you are sharp, but not more than a semitone (first case). this smaller distance is measured over the top 50%-100%.
+            }
+            else if(current <= exmin1){
+                percent = this.percent(current, exmin1, exmin3);
+                grade = percent * 50; //if you are more than 1 semitone flat (and less than 3) you can only get between 0-50%
+            } 
+            else if(current > exmin1){
+                percent = this.percent(current, expected, exmin1);
+                grade = (percent * 50) + 50; // if you are less than 1 semitone flat, your score will be between 50 -100.
+            }
+        }
+        return grade;
+```
