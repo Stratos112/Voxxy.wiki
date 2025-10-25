@@ -3,11 +3,13 @@
 
 ### Open Notes
 * [Notes](Notes)
-* [meeting notes](MoreNotes)
 ---
 ### Current Features
 * [User Profile](User-Profile)
-* [Range Game](Range-Game)
+* [Range Determination Game](Range-Game)
+* [Pitch Matching Game](Pitch-Game)
+---
+### Global Metrics
 * [Grading](Grading)
 ---
 ### New Ideas
