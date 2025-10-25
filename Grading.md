@@ -4,6 +4,9 @@ In order to feed it audio data, call the grade method from inside a hook like Us
 
 ### The Grading Benchmark:
 
+<img width="1007" height="282" alt="image" src="https://github.com/user-attachments/assets/4b5f2fb6-b53c-4e81-9121-baa59908f8ed" />
+
+This is in semitones.
 ```
 if(current > explus3 || current < exmin3)
         {
@@ -29,3 +32,8 @@ if(current > explus3 || current < exmin3)
         }
         return grade;
 ```
+
+This is in semitones. 
+
+### Example: 
+For the range determination section, I am calling this by changing a state hook called "isListening", inside the hook it calls this function. Every 'frame' takes the grade from that 'frame', adds it to a sum, then divides by 2. so we have a live average. At the end of 5 seconds "listening" is set to false, and this method stops being called. The running average is then used to determine if the pitch should be incremented. I think its set at 70% causes an increment.
