@@ -1,4 +1,4 @@
-# Voxxy This is the main title
+# Voxxy
 
 <img alt="Fox-calling_Fox-Factfile_BBC-Earth-Factfiles" src="https://github.com/user-attachments/assets/ad633eef-9247-4e94-b276-352cfe4e4edf" />
 
