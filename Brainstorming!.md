@@ -25,6 +25,6 @@ Where would this be accessible from? Would it have some interactive components o
 ### Flat vs sharp
 ### Intervals
 ### Upload a song. 
-
+  
 ## Songwriting tools
-
+- Not sure what Ideas reesie had here!
